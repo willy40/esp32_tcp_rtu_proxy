@@ -1,0 +1,126 @@
+# ESP-IDF specific files and directories
+build/
+sdkconfig.old
+*.tmp
+
+# IDE files
+.vscode/
+.claude/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Flash download tool files
+*.bin
+download.config
+
+# Documentation build
+docs/_build/
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+
+# ESP-IDF menuconfig backup
+sdkconfig.old*
+
+# Flash encryption and secure boot keys (NEVER commit these!)
+*.pem
+*.key
+secure_boot_signing_key.pem
+flash_encryption_key.bin
+
+# Partition table binaries
+partition-table.bin
+
+# Application binaries
+*.elf
+*.map
+
+# Bootloader binaries
+bootloader.bin
+
+# IDF Monitor
+idf_monitor.py.bak
+
+# CLion
+cmake-build-*/
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+interface/node_modules/
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# managed_components (ESP Component Registry)
+managed_components/
+dependencies.lock
+# Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+# clangd
+.clangd
+.cache/
+
+# Node / React build
+node_modules/
+interface/build/
